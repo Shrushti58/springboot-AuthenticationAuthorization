@@ -1,0 +1,51 @@
+# Ignore Maven build output
+/target/
+
+# Maven wrapper
+/.mvn/
+/mvnw
+/mvnw.cmd
+
+# IntelliJ IDEA files
+/.idea/
+/*.iml
+/*.iws
+
+# Eclipse / STS files
+.classpath
+.project
+.settings/
+/.springBeans
+.factorypath
+
+# NetBeans
+/nbproject/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS or system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Compiled class files
+*.class
+
+# IDE / workspace cache / misc
+*.tmp
+*.bak
+*.swp
+*~ 
+
+# Sensitive or local config (if you store credentials separately)
+/.env
+.env.local
+application-local.properties
+# (Anything you don’t want to commit, like local config, secret keys, etc.)
